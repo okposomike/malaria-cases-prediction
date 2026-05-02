@@ -152,7 +152,7 @@ The project includes an interactive prediction function. Feed in 12 feature valu
 ```bash
 # 1. Clone the repository
 git clone https://github.com/YOUR_USERNAME/malaria-prediction.git
-cd malaria-prediction
+cd malaria-cases-prediction
 
 # 2. Install dependencies
 pip install -r requirements.txt
